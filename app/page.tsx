@@ -235,7 +235,7 @@ export default function Home() {
             <span>BASED IN BANGALORE, INDIA</span>
             <span>srinithipg1999@gmail.com</span>
             <a href="tel:+917358983804">+91 73589 83804 <span>↗</span></a>
-            <span>LINKEDIN</span>
+            <a href="https://www.linkedin.com/in/srinithipg/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
           </div>
         </div>
       </section>
