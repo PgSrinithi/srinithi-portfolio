@@ -1,3 +1,5 @@
+import ContactActions from "./contact-actions";
+
 const skills = [
   {
     title: "Frontend",
@@ -149,21 +151,21 @@ export default function Home() {
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
         </nav>
-        <a className="header-contact" href="mailto:srinithipg1999@gmail.com">
+        <a className="header-contact" href="#contact">
           Let&apos;s talk <ArrowIcon />
         </a>
       </header>
 
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="status-dot" /> FULL STACK ENGINEER · KOCHI, INDIA</p>
+          <p className="eyebrow"><span className="status-dot" /> FULL STACK ENGINEER · BANGALORE, INDIA</p>
           <h1>I make the<br />front end <span>feel</span><br />as good as it works.</h1>
           <p className="hero-intro">
             Frontend-focused engineer building fast, thoughtful digital experiences with React, Next.js, and TypeScript. I care about the details people notice, and the performance they shouldn&apos;t have to.
           </p>
           <div className="hero-actions">
             <a className="button-primary" href="#work">Explore my work <ArrowIcon /></a>
-            <a className="text-link" href="mailto:srinithipg1999@gmail.com">Get in touch <span>↗</span></a>
+            <a className="text-link" href="#contact">Get in touch <span>↗</span></a>
           </div>
           <div className="hero-proof">
             <div><strong>5<span>+</span></strong><small>YEARS BUILDING<br />FOR THE WEB</small></div>
@@ -230,8 +232,8 @@ export default function Home() {
           <p>Over 5+ years, I&apos;ve worked across enterprise e-commerce and document workflows, with a frontend focus and the full-stack range to understand what happens behind every interaction. At UST, I led frontend development on the Xerox e-commerce platform. At Infosys, I grew from trainee to owning a client&apos;s React frontend.</p>
           <p>I care about web performance, accessibility, secure code, and the small details that make software feel considered. I also enjoy sharing what I know through code reviews and mentoring.</p>
           <div className="contact-strip">
-            <span>BASED IN KOCHI, INDIA</span>
-            <a href="mailto:srinithipg1999@gmail.com">srinithipg1999@gmail.com <span>↗</span></a>
+            <span>BASED IN BANGALORE, INDIA</span>
+            <span>srinithipg1999@gmail.com</span>
             <a href="tel:+917358983804">+91 73589 83804 <span>↗</span></a>
             <span>LINKEDIN</span>
           </div>
@@ -274,11 +276,11 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="site-footer">
+      <footer className="site-footer" id="contact">
         <div className="section-wrap footer-inner">
           <div><p className="eyebrow">HAVE A GOOD ONE IN MIND?</p><h2>Let&apos;s make it<br /><span>feel right.</span></h2></div>
-          <a className="footer-email" href="mailto:srinithipg1999@gmail.com">srinithipg1999@gmail.com <span>↗</span></a>
-          <div className="footer-bottom"><a className="wordmark footer-mark" href="#home"><span className="wordmark-icon">S</span><span>SRINITHI P G<small>FRONTEND ENGINEER</small></span></a><span>KOCHI, INDIA · +91 73589 83804</span><span>© 2026 SRINITHI P G</span></div>
+          <ContactActions email="srinithipg1999@gmail.com" />
+          <div className="footer-bottom"><a className="wordmark footer-mark" href="#home"><span className="wordmark-icon">S</span><span>SRINITHI P G<small>FRONTEND ENGINEER</small></span></a><span>BANGALORE, INDIA · +91 73589 83804</span><span>© 2026 SRINITHI P G</span></div>
         </div>
       </footer>
     </main>

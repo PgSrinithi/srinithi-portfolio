@@ -165,9 +165,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer-inner .eyebrow { color: #aebcb5; }
 .footer-inner h2 { margin: 14px 0 50px; font-size: 52px; line-height: 1; letter-spacing: -.065em; }
 .footer-inner h2 span { color: var(--lime); font-family: Georgia, serif; font-weight: 400; font-style: italic; }
-.footer-email { display: flex; align-items: center; gap: 13px; padding-bottom: 7px; border-bottom: 1px solid #72817b; font-size: 13px; transition: color .2s; }
-.footer-email:hover { color: var(--lime); }
-.footer-email span { color: var(--lime); }
+.footer-contact-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.footer-email { font-size: 13px; }
+.copy-email, .open-email { color: var(--lime); font: 10px var(--mono); }
+.copy-email { padding: 8px 10px; border: 1px solid #72817b; background: transparent; cursor: pointer; }
+.copy-email:hover, .open-email:hover { color: white; }
+.open-email span { margin-left: 5px; }
 .footer-bottom { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; min-height: 66px; border-top: 1px solid #3e504a; color: #aebcb5; font: 8px var(--mono); }
 .footer-mark { color: var(--paper); font-family: var(--sans); font-size: 9px; }
 .footer-mark .wordmark-icon { width: 28px; height: 28px; background: var(--lime); color: var(--ink); font-size: 17px; }
@@ -253,7 +256,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .credential-block + .credential-block { border-left: 0; border-top: 1px solid #ccd9d1; padding: 23px 0 0; }
   .footer-inner { grid-template-columns: 1fr; gap: 0; padding-top: 48px; }
   .footer-inner h2 { margin-bottom: 24px; font-size: 46px; }
-  .footer-email { justify-self: start; font-size: 11px; }
+  .footer-contact-actions { gap: 12px; }
+  .footer-email { font-size: 11px; }
   .footer-bottom { grid-column: 1; flex-wrap: wrap; gap: 12px; padding: 16px 0; font-size: 7px; }
   .footer-bottom > span:nth-of-type(1) { order: 3; width: 100%; }
 }
